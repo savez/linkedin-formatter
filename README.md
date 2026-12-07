@@ -9,6 +9,8 @@ Scrivi in markup, copia, incolla. Funziona offline, non invia niente a nessuno.
 
 [![CI](https://github.com/savez/linkedin-formatter/actions/workflows/ci.yml/badge.svg)](https://github.com/savez/linkedin-formatter/actions/workflows/ci.yml)
 [![Licenza: MIT](https://img.shields.io/badge/licenza-MIT-2F5D50)](LICENSE)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/savez)
+[![Offrimi una birra](https://img.shields.io/badge/Offrimi%20una%20birra-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/goeokwihgz)
 
 [**Apri l'app**](https://linkedinformatter.smzstudio.it/app/) ·
 [**Chrome / Edge**](https://github.com/savez/linkedin-formatter/releases/latest/download/linkedin-formatter-chrome.zip) ·
